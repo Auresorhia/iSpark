@@ -1,0 +1,16 @@
+# --- Dépendances (indispensable d'ignorer ça) ---
+node_modules/
+vendor/
+
+# --- Logs et fichiers système ---
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Fichiers de build/archives ---
+*.zip
+assistant-de-choix/asset/assistant.zip
+
+# --- WordPress (si jamais tu as copié d'autres fichiers par erreur) ---
+wp-config.php
+.htaccess

@@ -1,0 +1,182 @@
+.adc-admin-wrapper {
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.adc-header h1 {
+    color: #2c3338;
+    font-weight: 700;
+}
+
+.adc-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.adc-step-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e4e7;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.adc-step-header {
+    background: #011627;
+    color: #fff;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.delete-step-btn {
+    background: #583EFF;
+    border: none;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.delete-step-btn:hover {
+    background: #b32d2e;
+}
+
+.adc-card-body {
+    padding: 15px;
+    flex: 1;
+}
+
+.adc-input-group {
+    margin-bottom: 15px;
+}
+
+.adc-input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #011627;
+}
+
+.widefat {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #c3c4c7;
+}
+
+.adc-options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.adc-option-row {
+    background: white;
+    border: 1px solid #011627;
+    border-radius: 6px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 8px;
+    align-items: center;
+}
+
+.adc-filters-panel {
+    grid-column: 1 / -1;
+    background: #fff;
+    border: 1px solid #7CA1FF;
+    border-radius: 4px;
+    padding: 10px;
+    margin-top: 5px;
+    display: none;
+}
+
+.adc-filters-panel.active {
+    display: block;
+    animation: fadeIn 0.3s;
+}
+
+.adc-filters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.adc-filter-col h4 {
+    margin: 0 0 8px 0;
+    font-size: 12px;
+    color: #7CA1FF;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 4px;
+}
+
+.adc-checkbox-label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+
+.adc-toggle-filters {
+    background: #7CA1FF;
+    border: transparent;
+    color: white;
+    cursor: pointer;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    width: 100%;
+}
+
+.adc-toggle-filters:hover {
+    background: #fff;
+    border: 1px solid #7CA1FF;
+    cursor: pointer;
+    color: black;
+}
+
+.adc-actions-bar {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ccd0d4;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.button-small {
+    background-color: white;
+    border: 1px solid #011627;
+    padding: 3px 0 3px 0;
+    border-radius: 8px;
+}
+
+.button-small:hover {
+    background-color: #011627;
+    color: white;
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
